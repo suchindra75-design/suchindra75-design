@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" role="img" aria-label="Suchindra Denduluri">
 <style>
 .swing{transform-origin:1040px -40px;animation:swing 7s ease-in-out infinite}
-.lit{animation:on 1.5s both}
-@keyframes on{0%,22%{opacity:0}26%{opacity:.75}31%{opacity:.1}42%{opacity:.15}100%{opacity:1}}
+.lit{animation:on 1.9s .5s backwards}
+@keyframes on{0%{opacity:1}14%{opacity:.08}30%{opacity:.1}35%{opacity:.75}41%{opacity:.15}50%{opacity:.2}100%{opacity:1}}
 @keyframes swing{0%,100%{transform:rotate(.9deg)}50%{transform:rotate(-.9deg)}}
 @media (prefers-reduced-motion:reduce){.swing,.lit{animation:none}}
 </style>
