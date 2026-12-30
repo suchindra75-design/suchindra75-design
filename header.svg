@@ -12,7 +12,7 @@
 <linearGradient id="shade"><stop offset="0" stop-color="#BFB398"/><stop offset=".3" stop-color="#FBF4E2"/><stop offset=".62" stop-color="#E9DEC5"/><stop offset="1" stop-color="#A89C80"/></linearGradient>
 <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="16"/></filter>
 <filter id="wall" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".018 .03" numOctaves="4" seed="4"/><feDiffuseLighting surfaceScale="5" lighting-color="#fff"><feDistantLight azimuth="-70" elevation="58"/></feDiffuseLighting></filter>
-<clipPath id="below"><path d="M0 206H1280V480H0z"/></clipPath>
+<clipPath id="below"><path d="M-200 206H1500V760H-200z"/></clipPath>
 <clipPath id="card"><rect width="1280" height="480" rx="20"/></clipPath>
 </defs>
 <g clip-path="url(#card)">
